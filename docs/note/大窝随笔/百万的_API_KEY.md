@@ -1,6 +1,6 @@
 # 百万的 API KEY
 
-> **本站持续完全免费 18 个月，且永不支持注册与购买！**
+> **本站持续完全免费 19 个月，且永不支持注册与购买！**
 >
 > - 个人用不完，如果是薅羊毛请找个大羊毛，不要来捡这一点点肉！
 > - 报错、截断可以重试，失败多换模型并在群中反馈
@@ -41,12 +41,14 @@ API 用途：[Cherry Studio/酒馆/rikkahub/kelivo/...]（必填）
 
 ## 四、推荐客户端 ([QQ 群](https://qm.qq.com/q/2nPuWaigM4) 有安装包)
 
-| 平台        | 客户端        | 官网地址                                            | GitHub 地址                                                                  |
-| ----------- | ------------- | --------------------------------------------------- | ---------------------------------------------------------------------------- |
-| Windows/Mac | Cherry Studio | [Cherry Studio](https://www.cherry-ai.com/download) | [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio/releases) |
-| iOS         | Kelivo        | [Kelivo](https://kelivo.psycheas.top/zh/)           | [Chevey339/kelivo](https://github.com/Chevey339/kelivo/releases)             |
-| 安卓        | rikkahub      | [rikkahub](https://rikka-ai.com)                    | [rikkahub/rikkahub](https://github.com/rikkahub/rikkahub/releases)           |
-| 安卓        | Aether        | [Aether](https://aether.baimoqilin.com/)            | [Zhou-Shilin/Aether](https://github.com/Zhou-Shilin/Aether/releases)         |
+| 支持设备                                     | 客户端               | 官网地址                                              | GitHub 地址                                                                  |
+| -------------------------------------------- | -------------------- | ----------------------------------------------------- | ---------------------------------------------------------------------------- |
+| Windows / Mac / Linux                        | Cherry Studio        | [Cherry Studio](https://www.cherryai.com.cn/download) | [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio/releases) |
+| Android                                      | Cherry Studio 安卓版 | [Cherry Studio](https://www.cherryai.com.cn/download) | [CherryHQ/cherry-studio-app](https://github.com/CherryHQ/cherry-studio-app)  |
+| Windows / Mac / Linux / iOS / Android / 鸿蒙 | Kelivo               | [Kelivo](https://kelivo.psycheas.top/downloads)       | [Chevey339/kelivo](https://github.com/Chevey339/kelivo/releases)             |
+| Windows / Mac / Linux / iOS / Android        | Chatbox              | [Chatbox](https://chatboxai.app/zh/download)          | [chatboxai/chatbox](https://github.com/chatboxai/chatbox/releases)           |
+| Android                                      | rikkahub             | [rikkahub](https://rikka-ai.com/download)             | [rikkahub/rikkahub](https://github.com/rikkahub/rikkahub/releases)           |
+| Android                                      | Aether               | [Aether](https://aether.baimoqilin.com/)              | [Zhou-Shilin/Aether](https://github.com/Zhou-Shilin/Aether/releases)         |
 
 ## 五、微信打赏
 
